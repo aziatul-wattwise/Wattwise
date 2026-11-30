@@ -1,0 +1,133 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF4FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WattWise"
+            android:textColor="#C94F91"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About the Developer"
+            android:textColor="#C94F91"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="25dp" />
+
+        <ImageView
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/developer_photo"
+            android:scaleType="centerCrop"
+            android:contentDescription="Developer Profile Picture" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:text="Nur Aziatul Binti Mohd Hanafi"
+            android:textColor="#C94F91"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:text="Student ID: 2024672322\nClass: CDCS2405C\nBachelor of Information Technology (Creative IT)"
+            android:textColor="#A66B8B"
+            android:textSize="14sp"
+            android:lineSpacingExtra="5dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:background="#F8D7E8"
+            android:padding="18dp"
+            android:text="About the Application"
+            android:textColor="#C94F91"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#F8D7E8"
+            android:padding="18dp"
+            android:text="WattWise is an electricity bill calculator application that helps users estimate their monthly electricity charges. Users can enter their electricity usage, select a billing month, apply a rebate and view their final bill. The application also allows users to save, edit, delete and review their bill history."
+            android:textColor="#A66B8B"
+            android:textSize="14sp"
+            android:lineSpacingExtra="5dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:background="#F8D7E8"
+            android:padding="18dp"
+            android:text="How to Use WattWise"
+            android:textColor="#C94F91"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#F8D7E8"
+            android:padding="18dp"
+            android:text="1. Get Started\nOpen WattWise and tap the Get Started button to access the main menu.\n\n2. Calculate Electricity Bill\nTap Calculate to open the calculator. Select a billing month, enter electricity usage between 1 and 1000 kWh, and choose a rebate between 0% and 5%.\n\n3. Preview Bill\nTap Preview Bill to view the estimated electricity charges without saving the calculation.\n\n4. Calculate and Save\nTap Calculate Bill to calculate the final cost and save the bill information in the local database.\n\n5. View Bill History\nTap History to view previously saved bills. The list displays the billing month and final cost. Select a record to view its details.\n\n6. Edit or Delete Bill\nInside the bill details page, tap Edit Bill to update the electricity usage and rebate. Tap Delete Bill to remove a saved record.\n\n7. About Page\nTap About to view information about the application and its developer."
+            android:textColor="#A66B8B"
+            android:textSize="14sp"
+            android:lineSpacingExtra="5dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:gravity="center"
+            android:text="GitHub Repository"
+            android:textColor="#C94F91"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:text="GitHub link will be added here"
+            android:textColor="#A66B8B"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="20dp"
+            android:text="© 2026 WattWise. All Rights Reserved."
+            android:textColor="#A66B8B"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>

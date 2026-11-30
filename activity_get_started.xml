@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#F4FAF5">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚡"
+        android:textSize="65sp"
+        android:textColor="#238B45"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="WattWise"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#176B35"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SMART ELECTRICITY BILL CALCULATOR"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:textColor="#57936A"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Your Electricity Bills Easily"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:textColor="#174D2B"
+        android:gravity="center"
+        android:layout_marginTop="45dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Calculate your estimated electricity bill, track your monthly usage and manage your expenses with WattWise."
+        android:textSize="15sp"
+        android:textColor="#68776C"
+        android:gravity="center"
+        android:lineSpacingExtra="6dp"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btnGetStarted"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="Get Started"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#238B45"
+        android:layout_marginTop="55dp"/>
+
+</LinearLayout>

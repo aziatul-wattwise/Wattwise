@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF4FA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WattWise"
+            android:textColor="#C94F91"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Bill Details"
+            android:textColor="#C94F91"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvDetailMonth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="#F8D7E8"
+            android:padding="18dp"
+            android:text="Billing Month"
+            android:textColor="#80566F"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/tvDetailUsage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="18dp"
+            android:text="Electricity Usage"
+            android:textColor="#80566F"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@+id/tvDetailCharges"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="18dp"
+            android:text="Total Charges"
+            android:textColor="#80566F"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@+id/tvDetailRebate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="18dp"
+            android:text="Rebate"
+            android:textColor="#80566F"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@+id/tvDetailFinalCost"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#E8A5C8"
+            android:padding="20dp"
+            android:text="Final Cost"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+        <Button
+            android:id="@+id/btnEditBill"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="#E8A5C8"
+            android:text="Edit Bill"
+            android:textColor="#FFFFFF" />
+        <Button
+            android:id="@+id/btnDeleteBill"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#C94F91"
+            android:text="Delete Bill"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+</ScrollView>
